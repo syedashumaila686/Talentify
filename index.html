@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talentify — by Syeda Shumaila</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- ══ NAVBAR ══════════════════════════════════════════════════ -->
+<header>
+    <nav class="navbar">
+        <div class="logo"><i class="fas fa-star"></i> Talentify</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Talents</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#register">Register</a></li>
+            <li><a href="#search-section">Search</a></li>
+            <li><a href="#publicTalents">Browse</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+    </nav>
+</header>
+
+<!-- ══ HERO ════════════════════════════════════════════════════ -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Showcase Your Talent</h1>
+        <p>Pakistan's #1 platform to discover and register talented individuals.</p>
+        <div class="hero-buttons">
+            <a href="#register" class="btn">Register Now</a>
+            <a href="#publicTalents" class="btn btn-outline">Browse Talents</a>
+        </div>
+        <div class="hero-stats">
+            <div class="stat"><span id="statCount">0</span><small>Registered</small></div>
+            <div class="stat"><span>50+</span><small>Talents</small></div>
+            <div class="stat"><span>3</span><small>Countries</small></div>
+        </div>
+    </div>
+</section>
+
+<!-- ══ ABOUT ═══════════════════════════════════════════════════ -->
+<section id="about" class="about">
+    <div class="about-grid">
+        <div class="about-text">
+            <h2>About Talentify</h2>
+            <p>Talentify is Pakistan's premier talent showcase platform founded by <strong>Syeda Shumaila</strong>. We connect skilled individuals with opportunities across web development, graphic designing, photography, mehndi designing, event decoration, makeup artistry, tailoring, cooking, handicrafts, painting, tutoring, and many more.</p>
+            <div class="about-features">
+                <div class="feature"><i class="fas fa-shield-alt"></i><span>Verified Profiles</span></div>
+                <div class="feature"><i class="fas fa-globe"></i><span>Worldwide Reach</span></div>
+                <div class="feature"><i class="fas fa-bolt"></i><span>Quick Registration</span></div>
+            </div>
+        </div>
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=600" alt="Team">
+        </div>
+    </div>
+</section>
+
+<!-- ══ SERVICES ════════════════════════════════════════════════ -->
+<section id="services" class="services">
+    <h2>Popular Talents</h2>
+    <p class="section-sub">Discover what our community has to offer</p>
+    <div class="service-container">
+        <div class="card"><i class="fas fa-code"></i><h3>Web Development</h3><p>Create websites and applications.</p></div>
+        <div class="card"><i class="fas fa-camera"></i><h3>Photography</h3><p>Professional photography services.</p></div>
+        <div class="card"><i class="fas fa-paint-brush"></i><h3>Mehndi Designing</h3><p>Creative mehndi artists for events.</p></div>
+        <div class="card"><i class="fas fa-palette"></i><h3>Graphic Design</h3><p>Logos, posters and branding.</p></div>
+        <div class="card"><i class="fas fa-utensils"></i><h3>Cooking</h3><p>Home chefs and catering services.</p></div>
+        <div class="card"><i class="fas fa-chalkboard-teacher"></i><h3>Tutoring</h3><p>Home tutors for all subjects.</p></div>
+    </div>
+</section>
+
+<!-- ══ GALLERY ══════════════════════════════════════════════════ -->
+<section id="gallery" class="gallery">
+    <h2>Talent Gallery</h2>
+    <p class="section-sub">A glimpse of our talented community</p>
+    <div class="gallery-container">
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=800" alt="Talent"><div class="gallery-overlay"><p>Photography</p></div></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800" alt="Talent"><div class="gallery-overlay"><p>Web Dev</p></div></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=800" alt="Talent"><div class="gallery-overlay"><p>Design</p></div></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=800" alt="Talent"><div class="gallery-overlay"><p>Business</p></div></div>
+    </div>
+</section>
+
+<!-- ══ REGISTER FORM ════════════════════════════════════════════ -->
+<section id="register" class="register-section">
+    <h2>Register Your Talent</h2>
+    <p class="section-sub">Join thousands of talented individuals on Talentify</p>
+
+    <form id="talentForm" enctype="multipart/form-data">
+
+        <div class="form-row">
+            <div class="form-group">
+                <label><i class="fas fa-user"></i> Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name">
+                <small class="error"></small>
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-envelope"></i> Email</label>
+                <input type="email" id="email" placeholder="Enter your email">
+                <small class="error"></small>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label><i class="fas fa-lock"></i> Password</label>
+                <input type="password" id="password" placeholder="Minimum 6 characters">
+                <small class="error"></small>
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-phone"></i> WhatsApp Number</label>
+                <input type="text" id="whatsapp" placeholder="+92 300 1234567">
+                <small class="error"></small>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label><i class="fas fa-star"></i> Your Talent</label>
+                <input type="text" id="skill" placeholder="e.g Graphic Designer">
+                <small class="error"></small>
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-map-marker-alt"></i> Area / City</label>
+                <input type="text" id="area" placeholder="Enter your city">
+                <small class="error"></small>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label><i class="fas fa-globe"></i> Select Your Country</label>
+            <select id="country">
+                <option value="">-- Select Country --</option>
+                <option value="pakistan">🇵🇰 Pakistan — Rs. 200</option>
+                <option value="india">🇮🇳 India — Rs. 300</option>
+                <option value="foreign">🌐 Other Country — $2 USD</option>
+            </select>
+            <small class="error"></small>
+        </div>
+
+        <!-- Payment Info Box -->
+        <div id="paymentInfo" class="payment-box" style="display:none;">
+            <h3><i class="fas fa-credit-card"></i> Payment Details</h3>
+            <div id="paymentDetails"></div>
+        </div>
+
+        <div class="form-group">
+            <label><i class="fas fa-align-left"></i> About Your Talent</label>
+            <textarea id="aboutTalent" rows="4" placeholder="Describe your talent, experience, and what services you offer..."></textarea>
+            <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+            <label><i class="fas fa-hashtag"></i> Transaction ID</label>
+            <input type="text" id="transactionId" placeholder="Enter transaction ID after payment">
+            <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+            <label><i class="fas fa-image"></i> Payment Screenshot</label>
+            <div class="file-upload-area" id="fileUploadArea">
+                <i class="fas fa-cloud-upload-alt"></i>
+                <p>Click to upload payment screenshot</p>
+                <small>PNG, JPG, JPEG accepted</small>
+                <input type="file" id="paymentProof" accept="image/*">
+            </div>
+            <div id="filePreview" style="display:none;">
+                <img id="previewImg" src="" alt="Preview" style="max-width:200px;border-radius:8px;margin-top:10px;">
+                <p id="fileName" style="color:#64748b;font-size:13px;"></p>
+            </div>
+            <small class="error"></small>
+        </div>
+
+        <button type="submit" class="btn btn-full" id="submitBtn">
+            <span id="btnText"><i class="fas fa-paper-plane"></i> Submit Registration</span>
+            <span id="btnSpinner" style="display:none;"><i class="fas fa-spinner fa-spin"></i> Submitting...</span>
+        </button>
+
+        <p id="serverMsg" class="server-msg"></p>
+    </form>
+</section>
+
+<!-- ══ SEARCH ══════════════════════════════════════════════════ -->
+<section id="search-section" class="search-section">
+    <h2>Find a Talent</h2>
+    <p class="section-sub">Search by name, skill, or city</p>
+    <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="e.g. Photographer, Lahore, Web Developer...">
+        <select id="filterCountry">
+            <option value="">All Countries</option>
+            <option value="pakistan">🇵🇰 Pakistan</option>
+            <option value="india">🇮🇳 India</option>
+            <option value="foreign">🌐 Foreign</option>
+        </select>
+        <button class="btn" onclick="filterTalents()"><i class="fas fa-search"></i> Search</button>
+    </div>
+</section>
+
+<!-- ══ PUBLIC TALENTS ══════════════════════════════════════════ -->
+<section id="publicTalents" class="public-talents">
+    <h2>Registered Talents</h2>
+    <p class="section-sub">Verified and approved profiles</p>
+    <div id="talentList" class="talent-list"></div>
+</section>
+
+<!-- ══ CONTACT ════════════════════════════════════════════════ -->
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-grid">
+        <div class="contact-card"><i class="fas fa-envelope"></i><h3>Email</h3><p>syedashumaila686@gmail.com</p></div>
+        <div class="contact-card"><i class="fas fa-phone"></i><h3>Phone</h3><p>+92 3488904402</p></div>
+        <div class="contact-card"><i class="fas fa-map-marker-alt"></i><h3>Location</h3><p>Pakistan</p></div>
+    </div>
+</section>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════════ -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-brand">
+            <h3><i class="fas fa-star"></i> Talentify</h3>
+            <p>Founded by Syeda Shumaila</p>
+            <p>Pakistan's #1 talent platform</p>
+        </div>
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <a href="#home">Home</a>
+            <a href="#register">Register</a>
+            <a href="#publicTalents">Browse</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-social">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 Talentify by Syeda Shumaila. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<!-- ══ WHATSAPP FLOAT BUTTON ═══════════════════════════════════ -->
+<a href="https://wa.me/923001234567" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- ══ BACK TO TOP ════════════════════════════════════════════ -->
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
